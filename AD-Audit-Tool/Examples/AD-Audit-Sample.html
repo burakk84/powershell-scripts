@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Active Directory Account Audit — Synthetic Example</title>
+  <style>
+    body { font-family: Segoe UI, Arial, sans-serif; color: #1f2937; margin: 2rem; }
+    h1, h2 { color: #17365d; }
+    table { border-collapse: collapse; width: 100%; margin: 1rem 0 2rem; }
+    th, td { border: 1px solid #d1d5db; padding: .55rem; text-align: left; vertical-align: top; }
+    th { background: #eaf0f8; }
+    tr:nth-child(even) { background: #f8fafc; }
+    .notice { background: #fff7ed; border-left: 4px solid #f59e0b; padding: .75rem 1rem; }
+  </style>
+</head>
+<body>
+  <h1>Active Directory Account Audit</h1>
+  <p>Domain: <strong>example.test</strong> · Generated: 2026-12-01 10:00:00 +03:00</p>
+  <p class="notice">Synthetic example only. Names, groups, and dates below are fictional and do not come from a real directory.</p>
+  <h2>Summary</h2>
+  <table>
+    <thead><tr><th>Check</th><th>Count</th></tr></thead>
+    <tbody>
+      <tr><td>Users scanned</td><td>3</td></tr>
+      <tr><td>Enabled accounts inactive for 90+ days</td><td>1</td></tr>
+      <tr><td>Enabled accounts with no recorded logon</td><td>0</td></tr>
+      <tr><td>Locked accounts</td><td>1</td></tr>
+      <tr><td>Expired passwords</td><td>0</td></tr>
+      <tr><td>Passwords expiring within 14 days</td><td>1</td></tr>
+      <tr><td>Accounts in recognized privileged groups</td><td>1</td></tr>
+      <tr><td>Disabled accounts retaining direct group memberships</td><td>1</td></tr>
+      <tr><td>Accounts missing department</td><td>1</td></tr>
+    </tbody>
+  </table>
+  <h2>Accounts requiring review</h2>
+  <table>
+    <thead><tr><th>Name</th><th>Enabled</th><th>Finding</th></tr></thead>
+    <tbody>
+      <tr><td>Alex Morgan</td><td>True</td><td>Inactive for at least 90 days</td></tr>
+      <tr><td>Jordan Lee</td><td>False</td><td>Disabled account has direct group memberships</td></tr>
+      <tr><td>Sam Taylor</td><td>True</td><td>Locked out; password expires within 14 days; privileged group membership; department missing; AdminCount=1; verify current access</td></tr>
+    </tbody>
+  </table>
+</body>
+</html>
